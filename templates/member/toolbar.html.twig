@@ -1,0 +1,43 @@
+{# repos/fivondronana/fiv-manage-bundle/templates/member/toolbar.html.twig #}
+<div class="flex flex-wrap items-center gap-3 mb-6 p-4 bg-gray-50 rounded-xl border border-gray-200 shadow-sm" role="toolbar">
+    {% set currentGroup = null %}
+    
+    {% for item in items %}
+        {# Gestion des groupes #}
+        {% if item.group != currentGroup %}
+            {% if currentGroup is not null %}</div>{% endif %}
+            <div class="flex items-center gap-2 fiv-manage-toolbar-group" data-group="{{ item.group }}">
+            {% set currentGroup = item.group %}
+        {% endif %}
+
+        {# Calcul de l'URL #}
+        {% set href = item.route ? path(item.route, item.routeParams) : item.url %}
+
+        {# Le Bouton #}
+        {% set is_primary = item.id == 'new' %} {# Remplace 'new' par l'ID de ton bouton #}
+
+        <a href="{{ href }}"
+            class="inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-medium rounded-lg shadow-sm transition-all duration-200 cursor-pointer
+            {{ is_primary 
+                ? 'bg-indigo-600 text-white hover:bg-indigo-700 border border-transparent' 
+                : 'bg-white text-gray-700 border border-gray-300 hover:bg-gray-50 hover:text-indigo-600' }}">
+        {# <a href="{{ href }}"
+           class="inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-lg shadow-sm hover:bg-gray-50 hover:text-indigo-600 hover:border-indigo-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none transition-all duration-200 cursor-pointer" #}
+           
+           {# Attributs Stimulus (à décommenter quand tu auras le JS) #}
+           {# data-intelloctet--fiv-manage-bundle--fiv-manage-toolbar-item-id-param="{{ item.id }}" #}
+           {# data-action="click->intelloctet--fiv-manage-bundle--fiv-manage-toolbar#productForm:prevent" #}
+        {# > #}
+            {# Icône (avec une taille fixe pour aligner le texte) #}
+            {% if item.icon %}
+                <span class="w-5 h-5 flex items-center justify-center text-gray-50 group-hover:text-indigo-600 transition-colors">
+                    {{ ux_icon(item.icon) }}
+                </span>
+            {% endif %}
+            
+            <span>{{ item.label }}</span>
+        </a>
+        
+    {% endfor %}
+    {% if currentGroup is not null %}</div>{% endif %}
+</div>

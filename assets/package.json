@@ -1,0 +1,31 @@
+{
+    "name": "@intelloctet/fiv-manage-bundle",
+    "version": "1.0.0",
+    "keywords": ["symfony-ux"],
+    "symfony": {
+        "controllers": {
+            "fiv-manage-toolbar": {
+                "main": "dist/toolbar.js",
+                "fetch": "eager",
+                "enabled": true,
+                "autoimport": {
+                    "@hotwired/stimulus": true
+                }
+            },
+            "fiv-manage-member": {
+                "main": "dist/member.js",
+                "fetch": "lazy",
+                "enabled": true,
+                "autoimport": {
+                    "@hotwired/stimulus": true
+                }
+            }
+        },
+        "importmap": {
+            "@hotwired/stimulus": "^3.0.0"
+        }
+    },
+    "peerDependencies": {
+        "@hotwired/stimulus": "^3.0.0"
+    }
+}

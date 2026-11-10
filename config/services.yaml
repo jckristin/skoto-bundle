@@ -1,0 +1,14 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    Intelloctet\FivManageBundle\:
+        resource: '../src/'
+        exclude:
+            - '../src/FivManageBundle.php'
+
+    # Tous les items du seller-bundle
+    Intelloctet\FivManageBundle\Toolbar\Item\:
+        resource: '../src/Toolbar/Item/'
+        tags: ['fiv_manage.toolbar_item']

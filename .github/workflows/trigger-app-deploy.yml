@@ -1,0 +1,18 @@
+name: Trigger Matsiro App Deploy
+
+on:
+  push:
+    branches: [ master ] # ou main
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+     # ✅ Ajoutez cette ligne pour charger les secrets de l'environnement MATSIRO
+    environment: MATSIRO 
+    steps:
+      - name: Trigger App Deployment
+        uses: peter-evans/repository-dispatch@v3
+        with:
+          token: ${{ secrets.PAT_TOKEN }}
+          repository: jckristin/matsiro-app
+          event-type: bundle-updated
