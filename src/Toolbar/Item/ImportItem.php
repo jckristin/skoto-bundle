@@ -1,11 +1,11 @@
 <?php
 
-namespace Intelloctet\FivManageBundle\Toolbar\Item;
+namespace Intelloctet\SkotoBundle\Toolbar\Item;
 
-use Intelloctet\FivManageBundle\Toolbar\AbstractFivManageToolbarItem;
+use Intelloctet\SkotoBundle\Toolbar\AbstractSkotoToolbarItem;
 use Override;
 
-class ImportItem extends AbstractFivManageToolbarItem
+class ImportItem extends AbstractSkotoToolbarItem
 {
     public function getId(): string
     {

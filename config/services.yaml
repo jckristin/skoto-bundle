@@ -3,12 +3,12 @@ services:
         autowire: true
         autoconfigure: true
 
-    Intelloctet\FivManageBundle\:
+    Intelloctet\SkotoBundle\:
         resource: '../src/'
         exclude:
-            - '../src/FivManageBundle.php'
+            - '../src/SkotoBundle.php'
 
     # Tous les items du seller-bundle
-    Intelloctet\FivManageBundle\Toolbar\Item\:
+    Intelloctet\SkotoBundle\Toolbar\Item\:
         resource: '../src/Toolbar/Item/'
-        tags: ['fiv_manage.toolbar_item']
+        tags: ['skoto.toolbar_item']

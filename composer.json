@@ -1,13 +1,13 @@
 {
-    "name": "intelloctet/fiv-manage-bundle",
-    "description": "Pour gere les activites de scouts sur fivondronana",
+    "name": "intelloctet/skoto-bundle",
+    "description": "Pour gere les activites de scouts",
     "type": "symfony-bundle",
     "version": "1.0.0",
-    "keywords": ["symfony-ux", "bundle","symfony",  "fivondronana", "scouts"],
+    "keywords": ["symfony-ux", "bundle","symfony",  "fivondronana", "scout", "skoto"],
     "license": "proprietary",
     "autoload": {
         "psr-4": {
-            "Intelloctet\\FivManageBundle\\": "src/"
+            "Intelloctet\\SkotoBundle\\": "src/"
         }
     },
     "authors": [

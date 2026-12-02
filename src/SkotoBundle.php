@@ -1,12 +1,12 @@
 <?php
-namespace Intelloctet\FivManageBundle;
+namespace Intelloctet\SkotoBundle;
 
 use Symfony\Component\AssetMapper\AssetMapperInterface;
 use Symfony\Component\DependencyInjection\ContainerBuilder;
 use Symfony\Component\DependencyInjection\Loader\Configurator\ContainerConfigurator;
 use Symfony\Component\HttpKernel\Bundle\AbstractBundle;
 
-class FivManageBundle extends AbstractBundle
+class SkotoBundle extends AbstractBundle
 {
     public function loadExtension(
         array $config,
@@ -33,7 +33,7 @@ class FivManageBundle extends AbstractBundle
         $builder->prependExtensionConfig('framework', [
             'asset_mapper' => [
                 'paths' => [
-                    __DIR__ . '/../assets/dist' => '@FivManage',
+                    __DIR__ . '/../assets/dist' => '@Skoto',
                 ],
             ],
         ]);

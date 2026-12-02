@@ -1,5 +1,5 @@
 <?php
-namespace Intelloctet\FivManageBundle\Entity;
+namespace Intelloctet\SkotoBundle\Entity;
 
 use Doctrine\ORM\Mapping as ORM;
 

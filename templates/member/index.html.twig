@@ -3,15 +3,15 @@
 {% block body %}
    <div
     class="container mx-auto px-4 py-12 max-w-4xl"
-    {{ stimulus_controller('intelloctet--fiv-manage-bundle--fiv-manage-member') }}
+    {{ stimulus_controller('intelloctet--skoto-bundle--skoto-member') }}
 >
 
         <div class="mb-6">
-            {{ fiv_manage_toolbar() }}
+            {{ skoto_toolbar() }}
         </div>
 
         {# ✅ La liste des formulaires (Target bien orthographiée : formsList) #}
-        {# <div data-intelloctet--fiv-manage-bundle--fiv-manage-product-target="formsList" class="space-y-6 mb-6"></div> #}
+        {# <div data-intelloctet--skoto-bundle--skoto-product-target="formsList" class="space-y-6 mb-6"></div> #}
 
         {# ✅ On utilise une grille responsive (1 colonne sur mobile, 2 sur PC) #}
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">

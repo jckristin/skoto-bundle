@@ -1,19 +1,19 @@
 <?php
 
-namespace Intelloctet\FivManageBundle\Toolbar;
+namespace Intelloctet\SkotoBundle\Toolbar;
 
 use Twig\Environment;
 
-class FivManageToolbarRenderer
+class SkotoToolbarRenderer
 {
     public function __construct(
         private readonly Environment $twig,
-        private readonly FivManageToolbarBuilder $builder,
+        private readonly SkotoToolbarBuilder $builder,
     ) {}
 
     public function render(): string
     {
-        return $this->twig->render('@FivManage/member/toolbar.html.twig', [
+        return $this->twig->render('@Skoto/member/toolbar.html.twig', [
             'items' => $this->builder->getItems(),
         ]);
     }

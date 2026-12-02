@@ -1,20 +1,20 @@
 <?php
 
-namespace Intelloctet\FivManageBundle\Toolbar;
+namespace Intelloctet\SkotoBundle\Toolbar;
 
 use Symfony\Component\DependencyInjection\Attribute\AutowireIterator;
 use Symfony\Component\Security\Core\Authorization\AuthorizationCheckerInterface;
 
-class FivManageToolbarBuilder
+class SkotoToolbarBuilder
 {
-    /** @param iterable<AbstractFivManageToolbarItem> $items */
+    /** @param iterable<AbstractSkotoToolbarItem> $items */
     public function __construct(
-        #[AutowireIterator('fiv_manage.toolbar_item')]
+        #[AutowireIterator('skoto.toolbar_item')]
         private readonly iterable $items,
         private readonly AuthorizationCheckerInterface $auth,
     ) {}
 
-    /** @return AbstractFivManageToolbarItem[] */
+    /** @return AbstractSkotoToolbarItem[] */
     public function getItems(): array
     {
         $indexed = [];

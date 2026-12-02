@@ -1,8 +1,8 @@
 <?php
-namespace Intelloctet\FivManageBundle\Service\Provider;
+namespace Intelloctet\SkotoBundle\Service\Provider;
 
 use Doctrine\ORM\EntityManagerInterface;
-use Intelloctet\FivManageBundle\Entity\Member;
+use Intelloctet\SkotoBundle\Entity\Member;
 use Matsiro\Contracts\Skoto\MemberItem;
 use Matsiro\Contracts\Skoto\MemberProviderInterface;
 use Symfony\Component\DependencyInjection\Attribute\AsAlias;

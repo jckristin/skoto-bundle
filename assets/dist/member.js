@@ -4,14 +4,14 @@ export default class extends Controller {
     // ✅ 1. On déclare la Target qui va contenir la liste des formulaires
     static targets = ['formsList'];
     // ✅ On déclare le modal comme un "Outlet" (une dépendance Stimulus)
-    static outlets = ['intelloctet--fiv-manage-bundle--fivManage-modal'];
+    static outlets = ['intelloctet--skoto-bundle--skoto-modal'];
 
     connect() {
-        console.log('[FivManage] Member Controller connected');
+        console.log('[Skoto] Member Controller connected');
     }
 
     disconnect() {
-        console.log('[FivManage] Member Controller disconnected');
+        console.log('[Skoto] Member Controller disconnected');
     }
 
     // Appelé par la Toolbar

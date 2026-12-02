@@ -1,9 +1,9 @@
 <?php
 // repos/seller-bundle/src/Toolbar/AbstractSellerToolbarItem.php
 
-namespace Intelloctet\FivManageBundle\Toolbar;
+namespace Intelloctet\SkotoBundle\Toolbar;
 
-abstract class AbstractFivManageToolbarItem
+abstract class AbstractSkotoToolbarItem
 {
     abstract public function getId(): string;
     abstract public function getLabel(): string;

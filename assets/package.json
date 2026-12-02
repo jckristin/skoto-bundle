@@ -1,10 +1,10 @@
 {
-    "name": "@intelloctet/fiv-manage-bundle",
+    "name": "@intelloctet/skoto-bundle",
     "version": "1.0.0",
     "keywords": ["symfony-ux"],
     "symfony": {
         "controllers": {
-            "fiv-manage-toolbar": {
+            "skoto-toolbar": {
                 "main": "dist/toolbar.js",
                 "fetch": "eager",
                 "enabled": true,
@@ -12,7 +12,7 @@
                     "@hotwired/stimulus": true
                 }
             },
-            "fiv-manage-member": {
+            "skoto-member": {
                 "main": "dist/member.js",
                 "fetch": "lazy",
                 "enabled": true,
